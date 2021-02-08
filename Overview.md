@@ -12,6 +12,7 @@ However, those pieces qualify as an MVP, since they allow the fundamental mserv 
     * API:  [POST 5](https://example.org/mserv/rating)
     * Chat server: `/msg mservbot rate 5`
         * I don't think mserv needs to implement its own chat interface; the ability to stand up an IRC bot seems sufficient.  The only real problem there is presence detection, though the bot *could* be responsive to IRC status messages.
+        * We might be able to do this on the streaming end with a parameter in the request.  I don't know much about the state of the art on streaming players and libshout, though, so this is very theoretical.
 * Metadata
     * All the usual ID3 stuff
     * There's no reason not to allow arbitrary other tags and properties
